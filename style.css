@@ -1,5 +1,100 @@
+:root {
+    --dark-color-1: #2f4156;
+    --dark-color-2: #c8d9e6;
+    --light-color-1: #fff4fc;
+    --light-color-2: #e8ecef;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 2rem 3rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height: 1.7;
+    background-color: var(--dark-color-2);
+}
+
+.title {
+    font-size: 1.8rem;
+    text-align: center;
+    margin-block-end: 1.2rem;
+    color: var(--dark-color-1);
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 1.2rem;
+    max-inline-size: 60rem;
+    margin: 0 auto 3rem;
+}
+
+.card {
+    padding: 2rem;
+    border-radius: 1rem;
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 4;
+    gap: 0;
+}
+
+.card:nth-child(1), .card:nth-child(3), .card:nth-child(5) {
+    background: var(--light-color-1);
+}
+
+.card:nth-child(2), .card:nth-child(4), .card:nth-child(6) {
+    background: var(--light-color-2);
+}
+
+.card-title {
+    font-size: 1.15rem;
+    margin-block-end: 1.2rem;
+    position: relative;
+    color: var(--dark-color-1);
+}
+
+.card-title::after {
+    position: absolute;
+    content: "";
+    left: 0;
+    bottom: 0;
+    width: 30%;
+    height: 1px;
+    background-color: var(--dark-color-1);
+}
+
+.card-desc {
+    font-size: 0.825rem;
+    margin-block-end: 1.2rem;
+    line-height: 1.5;
+}
+
 .icon {
-    height: 2.5rem;
-    width: 2.5rem;
-    fill: blueviolet;
+    height: 3.5rem;
+    width: 3.5rem;
+    fill: var(--dark-color-1);
+    margin-block-end: 1.2rem;
+}
+
+.card-cta {
+    margin-block: 1.2rem;
+}
+
+.card-cta a {
+    font-size: 0.825rem;
+    font-weight: bold;
+    border: 1px solid var(--dark-color-1);
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    color: var(--dark-color-1);
+    border-radius: 0.35rem;
+}
+
+.card-cta a:hover, .card-cta a:focus-visible {
+    background-color: var(--dark-color-1);
+    color: var(--light-color-1);
 }
