@@ -61,7 +61,7 @@ body {
     position: absolute;
     content: "";
     left: 0;
-    bottom: 0;
+    bottom: -3px;
     width: 30%;
     height: 1px;
     background-color: var(--dark-color-1);
@@ -70,7 +70,7 @@ body {
 .card-desc {
     font-size: 0.825rem;
     margin-block-end: 1.2rem;
-    line-height: 1.5;
+    line-height: 1.7;
 }
 
 .icon {
@@ -97,4 +97,6 @@ body {
 .card-cta a:hover, .card-cta a:focus-visible {
     background-color: var(--dark-color-1);
     color: var(--light-color-1);
+    border: none;
+    outline: none;
 }
